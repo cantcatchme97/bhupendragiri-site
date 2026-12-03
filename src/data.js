@@ -4,6 +4,7 @@ export const WHATSAPP = '917045113637';
 // chapter: couture | menswear | editorial | personal
 export const SHOOTS = [
   { slug: 'the-living-canvas', title: 'The Living Canvas', chapter: 'couture', year: 2026, line: 'A sitar, a lake and the last of the sun', n: 5 },
+  { slug: 'the-gathering', title: 'The Gathering', chapter: 'couture', year: 2026, line: 'Gold tissue, old mirrors and a house full of laughter', n: 12 },
   { slug: 'white-symphony', title: 'White Symphony', chapter: 'couture', year: 2026, line: 'Ivory bridal couture and fine jewellery in the river mist', n: 12 },
   { slug: 'bougainvillea', title: 'Bougainvillea', chapter: 'couture', year: 2026, line: 'Rose silk in a wall of bougainvillea', n: 6 },
   { slug: 'river-song', title: 'River Song', chapter: 'couture', year: 2026, line: 'Rust, ivory and a paper fan on the river', n: 9 },
@@ -34,6 +35,7 @@ export const CHAPTERS = [
 // pinned sets on the way in: two frames side by side, the shoot's name across the seam
 export const SETS = [
   { slug: 'the-living-canvas', a: 4, b: 2 },
+  { slug: 'the-gathering', a: 1, b: 3 },
   { slug: 'white-symphony', a: 10, b: 8 },
   { slug: 'bougainvillea', a: 1, b: 4 },
   { slug: 'patriarchs', a: 2, b: 3 },
